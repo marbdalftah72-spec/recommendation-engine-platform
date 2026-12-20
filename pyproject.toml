@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "recommendation-engine-platform"
+version = "1.0.0"
+description = "Hybrid recommendation engine platform: collaborative, content, popularity, cold-start, diversity, evaluation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+recommend = "recommendation_engine.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
