@@ -34,7 +34,7 @@ command line interface and an API-like facade that mirrors a REST surface.
 No installation or third-party packages are required (Python 3.10+).
 
 ```bash
-cd project15-recommendation-engine-platform
+cd recommendation-engine-platform
 PYTHONPATH=src python3 -m recommendation_engine.cli demo
 PYTHONPATH=src python3 -m recommendation_engine.cli recommend --user user-01 --k 5
 PYTHONPATH=src python3 -m recommendation_engine.cli similar --item film-01
@@ -120,4 +120,4 @@ MIT — see `LICENSE`.
 
 ![Recommendation Engine Platform repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=recommendation-engine-platform&theme=tokyonight&hide_border=true)
 
-[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
